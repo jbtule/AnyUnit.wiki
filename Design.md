@@ -16,7 +16,7 @@ The repository is divided into four sections.
   - Tests and Fixtures can be parameterized
   - Tests can return a bool (true for pass, false for fail), which makes describing an example based parameterized test and fscheck random property test at the same time doable.
   - Fixtures implement `IAssertionHelper` properties to provide tests access to `IAssert` and `ILog` _Not sure about this design especially when Setup and Teardown are not provided.
-  - `IAssert` provides `AssertTrue` and `AssertFalse` in the Core Library. `Fail` and `Okay` for extension.
+  - `IAssert` provides `AssertTrue`, `AssertFalse`, `Ignore` in the Core Library. `Fail` and `Okay` are provide for more complex assertion extension methods.
   - PCL Profile targets .net4.0=<, WinPhone 7=<, Silverlight 4=<, WinRT, XBox. But the more interesting usage will be with Xamarin.IOS and Xamarin.Android, which should be very doable now that there is PCL support in mono.
 
 ##Runnner
