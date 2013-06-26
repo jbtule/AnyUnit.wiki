@@ -18,6 +18,7 @@ The repository is divided into four sections.
   - Fixtures implement `IAssertionHelper` properties to provide tests access to `IAssert` and `ILog` _Not sure about this design especially when Setup and Teardown are not provided.
   - `IAssert` provides `AssertTrue` and `AssertFalse` in the Core Library. `Fail` and `Okay` for extension.
   - PCL Profile targets .net4.0=<, WinPhone 7=<, Silverlight 4=<, WinRT, XBox. But the more interesting usage will be with Xamarin.IOS and Xamarin.Android, which should be very doable now that there is PCL support in mono.
+
 ##Runnner
   - The current design (open to changes), will be that Main runner is self hosting SignalR console runner (SignalR is ported to many programs so this might be okay). Main Runner launches satellite runners that connect back with list of tests to be run and then runs the tests and results return asynchronously. 
   - Console output unifies output for matching tests so that it's easier to read. Should be doable because we have the full list of tests.
