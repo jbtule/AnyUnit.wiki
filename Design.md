@@ -1,4 +1,5 @@
-PclUnit
+
+***
 
 #Philosophy
 
@@ -14,17 +15,20 @@ The repository is divided into four sections.
 ##PclUnit
   - Test Fixtures patterned after XUnit, fixture is allocated and disposed for each test.
   - Tests and Fixtures can be parameterized
+  - Tests can return a bool (true for pass, false for fail), which makes describing an example based parameterized test and fscheck random property test at the same time doable.
   - Fixtures implement `IAssertionHelper` properties to provide tests access to `IAssert` and `ILog` _Not sure about this design especially when Setup and Teardown are not provided.
   - `IAssert` provides `AssertTrue` and `AssertFalse` in the Core Library. `Fail` and `Okay` for extension.
-  - PCL Profile targets .net4.0=<, WinPhone 7=<, Silverlight 4=<, WinRT, XBox. Hopefully will add Xamarin.IOS and Xamarin.Android
+  - PCL Profile targets .net4.0=<, WinPhone 7=<, Silverlight 4=<, WinRT, XBox. But the more interesting usage will be with Xamarin.IOS and Xamarin.Android, which should be very doable now that there is PCL support in mono.
 ##Runnner
-  - Main runner is self hosting SignalR, SignalR is ported to many programs so this might be okay. Main Runner launches satellite runners that connect back with list of tests to be run and then results asynchronously. 
-  - Console output unifies output for matching tests
+  - The current design (open to changes), will be that Main runner is self hosting SignalR console runner (SignalR is ported to many programs so this might be okay). Main Runner launches satellite runners that connect back with list of tests to be run and then runs the tests and results return asynchronously. 
+  - Console output unifies output for matching tests so that it's easier to read. Should be doable because we have the full list of tests.
   - Output console, json, nunit xml or xunit xml
 
 ##WhoTestsTheTesters
-  - Currently Checked in is RoughRunner a .net executable for verifying the Core Testing works, should be replaced when project can self host
-  - Gallio Adapter would be nice
-
+  - Currently Checked in is RoughRunner a .net executable for verifying the Core Testing works, should be replaced when project can self test. Rough runner uses naming conventions to determine if the test results are correct or invalid.
+  - Gallio Adapter would be nice, especially a basic .net 4.0 one during development as we could use existing test runners.
+  - Continuous Integration,
+     - Travis-CI is setup to test Mono, Xamarin.ios may even be doable here.
+     - Codebetter TeamCity-CI request is in, but may not be able to test more that .net 4.0 on windows.
 ##Contrib
-  - PclUnit.Constraints is a straight PCL port of NUnit Constraints
+  - PclUnit.Constraints is a straight PCL port of NUnit Constraints that just removes features not present int the PCL Profile1
