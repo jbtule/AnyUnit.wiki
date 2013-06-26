@@ -1,4 +1,3 @@
-
 ***
 
 #Philosophy
@@ -29,6 +28,7 @@ The repository is divided into four sections.
   - Gallio Adapter would be nice, especially a basic .net 4.0 one during development as we could use existing test runners.
   - Continuous Integration,
      - Travis-CI is setup to test Mono, Xamarin.ios may even be doable here.
-     - Codebetter TeamCity-CI request is in, but may not be able to test more that .net 4.0 on windows.
+     - Codebetter TeamCity-CI request is in, but may not be able to test more that .net 4.0 on windows, we will see.
+
 ##Contrib
   - PclUnit.Constraints is a straight PCL port of NUnit Constraints that just removes features not present int the PCL Profile1
