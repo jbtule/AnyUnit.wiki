@@ -13,4 +13,9 @@ NUnit | MSTest | XUnit | PCLUnit | Comments
 [Ignore]|[Ignore]|[Fact(Skip="reason")]|Assert.Ignore()|Uses Assert instead of attribute
 [Timeout]|[Timeout]|[Fact(Timeout=n)]|[Test(Timeout=n)| Errors after timeout
 [Property]|[TestProperty]|[Trait]| N/A | No arbitraty metadata at present
-[TestCase]|[DataSource]|[Theory], [XxxData]| ParameterSetTestProducer
+[TestCase]|[DataSource]|[Theory], [XxxData]| ParameterSetTestProducer | ParameterSetTestProducer is a delegate type that can be reference by a static method name and type
+
+### Assertions
+
+Ported Nunit Constraint Assertions (use `Assert.That`)
+
