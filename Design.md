@@ -25,11 +25,12 @@ The repository is divided into four sections.
   - Output console, json, nunit xml or xunit xml
 
 ##WhoTestsTheTesters
-  - Currently Checked in is RoughRunner a .net executable for verifying the Core Testing works, should be replaced when project can self test. Rough runner uses naming conventions to determine if the test results are correct or invalid.
+  - The most basic test runner is RoughRunner. It's a .net executable for verifying the Core Testing works. Rough runner uses naming conventions to determine if the test results are correct or invalid.
+  - ConventionTestProcessor runs through the json test output
   - Gallio Adapter would be nice, especially a basic .net 4.0 one during development as we could use existing test runners.
   - Continuous Integration,
-     - Travis-CI is setup to test Mono, Xamarin.ios may even be doable here.
-     - Codebetter TeamCity-CI request is in, but may not be able to test more that .net 4.0 on windows, we will see.
+     - Travis-CI is setup to test Mono on Mac OS X, Xamarin.ios may even be doable here.
+     - Codebetter TeamCity-CI but can only tests .net 4.0 (x86,x64) and Silverilght 5.0 (x86) on windows 2003.
 
 ##Contrib
   - PclUnit.Constraints is a straight PCL port of NUnit Constraints that just removes features not present int the PCL Profile1
