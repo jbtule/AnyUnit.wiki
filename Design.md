@@ -17,7 +17,7 @@ The repository is divided into four sections.
   - Tests can return a bool (true for pass, false for fail), which makes describing an example based parameterized test and fscheck random property test at the same time doable.
   - Fixtures implement `IAssertionHelper` properties to provide tests access to `IAssert` and `ILog` _Not sure about this design especially when Setup and Teardown are not provided.
   - `IAssert` provides `AssertTrue`, `AssertFalse`, `Ignore` in the Core Library. `Fail` and `Okay` are provide for more complex assertion extension methods.
-  - PCL Profile targets .net4.0=<, WinPhone 7=<, Silverlight 4=<, WinRT, XBox. But the more interesting usage will be with Xamarin.IOS and Xamarin.Android, which should be very doable now that there is PCL support in mono.
+  - PCL Profile136 targets .net4.0=<, WinPhone, Silverlight 5, WinRT, Xamarin.IOs and Xamarin.Andriod.
 
 ##Runnner
   - The current design (open to changes), will be that Main runner is self hosting SignalR console runner (SignalR is ported to many programs so this might be okay). Main Runner launches satellite runners that connect back with list of tests to be run and then runs the tests and results return asynchronously. 
@@ -33,4 +33,4 @@ The repository is divided into four sections.
      - Codebetter TeamCity-CI but can only tests .net 4.0 (x86,x64) and Silverilght 5.0 (x86) on windows 2003.
 
 ##Contrib
-  - PclUnit.Constraints is a straight PCL port of NUnit Constraints that just removes features not present int the PCL Profile1
+  - PclUnit.Constraints is a straight PCL port of NUnit Constraints that just removes features not present in the PCL Profile136
