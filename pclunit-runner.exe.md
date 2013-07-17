@@ -55,6 +55,12 @@ The ids are referenced from the app level default config (satellites.yml) that p
 A satellite runner exe or script takes the following arguments
 
 ```
-runner <hidden|show> <id> <url> <tempdir> <assemblypaths...>
+runner.exe sat <hidden|show> <id> <url> <tempdir> <assemblypaths...>
 ```
 and should terminate when tests are complete.
+
+Also satellites support
+```
+runner.exe run <assemblypaths...>
+```
+For manual running of tests.
