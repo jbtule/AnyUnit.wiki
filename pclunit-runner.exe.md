@@ -4,6 +4,14 @@ pclunit-runner.exe runs tests in aggregate by launching satellite runners that c
 Expected usage: pclunit-runner.exe runconfig <options>  configFile
 <options> available:
   -o, --output=VALUE         Results File Output
+      --noerror              Only return error code if the test runner has 
+                               error
+      --showsats             Show windows for satellite processes
+      --teamcity             Team City results to Std out.
+      --include=VALUE        Include only specified assemblies, fixtures, 
+                               tests or categories by uniquename
+      --exclude=VALUE        Exclude specified assemblies, fixtures, tests or 
+                               categories by uniquename
 ```
 
 An example config file looks like this.
