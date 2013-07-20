@@ -20,9 +20,10 @@ The repository is divided into four sections.
   - PCL Profile136 targets .net4.0=<, WinPhone, Silverlight 5, WinRT, Xamarin.IOs and Xamarin.Andriod.
 
 ##Runnner
-  - The current design (open to changes), will be that Main runner is self hosting SignalR console runner (SignalR is ported to many programs so this might be okay). Main Runner launches satellite runners that connect back with list of tests to be run and then runs the tests and results return asynchronously. 
+  - The current design is that that Main runner is self hosting SignalR console runner (SignalR is ported to many programs so this might be okay). Main Runner launches satellite runners that connect back with list of tests to be run and then runs the tests and results return asynchronously. 
   - Console output unifies output for matching tests so that it's easier to read. Should be doable because we have the full list of tests.
-  - Output console, json, nunit xml or xunit xml
+  - Output console, json, with extension of possibley nunit xml or xunit xml
+  - See More [[pclunit-runner.exe]]
 
 ##WhoTestsTheTesters
   - The most basic test runner is RoughRunner. It's a .net executable for verifying the Core Testing works. Rough runner uses naming conventions to determine if the test results are correct or invalid.
