@@ -1,7 +1,7 @@
 anyunit-runner.exe runs tests in aggregate by launching satellite runners that connect back via signalr.
 
 ```
-Expected usage: pclunit-runner.exe runconfig <options>  configFile
+Expected usage: anyunit-runner.exe runconfig <options>  configFile
 <options> available:
   -o, --output=VALUE         Results File Output
       --noerror              Only return error code if the test runner has 
@@ -17,7 +17,7 @@ Expected usage: pclunit-runner.exe runconfig <options>  configFile
 An example config file looks like this.
 
 ```
-# Run PCL tests
+# Run tests
 ---
 config:
   assemblies:
