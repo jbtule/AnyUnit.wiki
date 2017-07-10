@@ -2,13 +2,13 @@
 
 #Philosophy
 
-The goal of PclUnit is not to reinvent the wheel, but to provide unified testing across all targetable .net platforms. The core library and test runner code are limited and target the broadest possible PCL profile to maximize portability.
+The goal of AnyUnit is not to reinvent the wheel, but to provide unified testing across all targetable .net platforms. The core library and test runner code are limited and target the broadest possible PCL profile to maximize portability.
 
 #Components
 The repository is divided into four sections.
  * **AnyUnit** - _The Core Library and Runner Logic_
  * **Runner** - _The Unified Runner executable and satellite executables_
- * **WhoTestsTheTesters** - _Test Projects and Scripts to Test PclUnit_
+ * **WhoTestsTheTesters** - _Test Projects and Scripts to Test AnyUnit_
  * **Contrib** - _Extensions to the Core Library_
 
 ##AnyUnit
@@ -37,4 +37,4 @@ The repository is divided into four sections.
 ##Contrib
   - AnyUnit.Constraints is a straight PCL port of NUnit Constraints that just removes features not present in the PCL Profile136, .net Standard 1.3
   - AnyUnit.Style.Xunit is a port of Xunit assertions and uses the extensibility of the AnyUnit test runner to do discovery of [Fact] more like xunit. Because AnyUnit injects it's assertion provider into each fixture, xunit style tests should inherit from TestsClass (which is available in the real xunit framework) or add IAssertionHelper to an existing base class.
-  - AnyUnit.Style.FsUnit is a port of FsUnit, depends on PclUnit Constraints, targets Profile47, .net Standard 1.6
+  - AnyUnit.Style.FsUnit is a port of FsUnit, depends on AnyUnit Constraints, targets Profile47, .net Standard 1.6
