@@ -1,5 +1,5 @@
 Welcome to the PclUnit wiki!
 
- * [[pclunit-runner.exe]]
+ * [[anyunit-runner.exe]]
  * [[Design]]
  * [[Comparison Matrix]]
