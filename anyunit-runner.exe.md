@@ -1,4 +1,4 @@
-pclunit-runner.exe runs tests in aggregate by launching satellite runners that connect back via signalr.
+anyunit-runner.exe runs tests in aggregate by launching satellite runners that connect back via signalr.
 
 ```
 Expected usage: pclunit-runner.exe runconfig <options>  configFile
